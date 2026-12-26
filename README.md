@@ -1,24 +1,23 @@
-# nvidia-ai-learning
-NVIDIA AI Technology Student Program - Weekly Tasks
-# NVIDIA AI Learning
+# Freshworks – Open Hiring Challenge
 
-## Week 1 - Baseline Assessment
+## Domain 2: Software Development & Cloud Technologies
 
-### Python
-Score: 5/5
+### Week 1 – Baseline Assessment
 
-### Programming Logic
-Score: 5/5
+**Programming Basics**
+- Status: To be assessed
 
-### Data Literacy
-Score: 5/5
+**Programming Logic**
+- Status: To be assessed
 
-## Learning Status
-- Python basics: Good understanding
-- Programming logic: Good understanding
-- Data literacy: Basic understanding
+### Learning Progress
+- Repository created.
+- Baseline assessment pending.
 
-## Next Steps
-- Practice Python programming
-- Improve logical thinking
-- Learn data handling basics
+### Evidence
+- GitHub repository created.
+
+### Next Steps
+- Complete programming baseline assessment.
+- Complete programming logic assessment.
+- Record results and add supporting proofs.
