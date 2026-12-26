@@ -5,19 +5,18 @@
 ### Week 1 – Baseline Assessment
 
 **Programming Basics**
-- Status: To be assessed
+- Score: 5/5
+- Status: Completed
 
 **Programming Logic**
-- Status: To be assessed
+- Score: 5/5
+- Status: Completed
 
 ### Learning Progress
-- Repository created.
-- Baseline assessment pending.
-
-### Evidence
 - GitHub repository created.
+- Programming basics assessment completed.
+- Programming logic assessment completed.
 
 ### Next Steps
-- Complete programming baseline assessment.
-- Complete programming logic assessment.
-- Record results and add supporting proofs.
+- Prepare supporting proofs.
+- Complete the weekly learning report.
