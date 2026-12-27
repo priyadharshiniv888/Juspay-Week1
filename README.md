@@ -1,22 +1,18 @@
-# Freshworks – Open Hiring Challenge
+# Juspay – Open Hiring Challenge
 
 ## Domain 2: Software Development & Cloud Technologies
 
-### Week 1 – Baseline Assessment
+### Week 1 Activities
 
-**Programming Basics**
-- Score: 5/5
-- Status: Completed
+- Completed baseline assessment.
+- Verified Git, Java, and Python installations.
+- Practised Python variables and data types.
+- Practised input and output operations.
+- Completed five exercises using conditional statements and loops.
 
-**Programming Logic**
-- Score: 5/5
-- Status: Completed
-
-### Learning Progress
-- GitHub repository created.
-- Programming basics assessment completed.
-- Programming logic assessment completed.
-
-### Next Steps
-- Prepare supporting proofs.
-- Complete the weekly learning report.
+### Technologies Used
+- Python
+- Java
+- Git
+- Visual Studio Code
+- GitHub
